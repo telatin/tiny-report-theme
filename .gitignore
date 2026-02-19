@@ -1,0 +1,44 @@
+# PDF output
+*.pdf
+
+# LaTeX build artifacts from clean.sh
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.glg
+*.glo
+*.gls
+*.idx
+*.ilg
+*.ind
+*.ist
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.acn
+*.acr
+*.alg
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*-blx.bib
+*.xdv
+*.slg
+*.slo
+*.sls
+
+# Aux files in subdirectories from clean.sh
+Chapters/*.aux
+Chapters/Appendices/*.aux
+Chapters/Annexes/*.aux
+Matter/*.aux
+
+# Minted cache
+_minted-*/
+
+# OS-specific files
+.DS_Store
